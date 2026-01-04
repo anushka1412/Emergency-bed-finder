@@ -1,0 +1,8 @@
+
+{
+  "name": "SwiftHealth: Emergency Bed Finder",
+  "description": "A life-saving platform to find real-time hospital bed availability and emergency medical facilities nearby, powered by AI and real-time grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
